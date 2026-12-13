@@ -45,16 +45,6 @@ Building LLM apps, agents and RAG pipelines, from prototype to production.
 
 ---
 
-## Contribution skyline
-
-<div align="center">
-
-<img src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution skyline" />
-
-</div>
-
----
-
 ## Pac-Man contributions
 
 <div align="center">
