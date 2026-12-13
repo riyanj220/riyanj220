@@ -65,8 +65,4 @@ Building LLM apps, agents and RAG pipelines, from prototype to production.
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/riyanj220/riyanj220/output/pacman-contribution-graph.svg" />
 </picture>
 
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=400&lines=Adios+Amigos." alt="Adios Amigos" />
-
 </div>
