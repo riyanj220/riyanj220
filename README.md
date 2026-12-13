@@ -23,10 +23,15 @@ Building LLM apps, agents and RAG pipelines, from prototype to production.
 
 <div align="center">
 
-<!-- Based on your top languages. Add frameworks (pytorch, tensorflow, fastapi...) after ?i= , names at https://skillicons.dev -->
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,rust,java,html,css,bash,docker,git,github,vscode&perline=12" alt="skills" />
-</a>
+<p>
+  <img src="https://skillicons.dev/icons?i=python" width="48" alt="python" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=django" width="48" alt="django" />&nbsp;
+  <img src="assets/langchain.svg" width="48" alt="LangChain" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=js" width="48" alt="js" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="nextjs" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=docker" width="48" alt="docker" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=azure" width="48" alt="azure" />
+</p>
 
 </div>
 
